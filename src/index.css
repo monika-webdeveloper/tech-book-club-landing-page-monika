@@ -1,0 +1,79 @@
+/* ============= GLOBAL CSS =============== */
+
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: 62.5%;
+
+  /* COLORS */
+  --neutral-900: #062630;
+  --neutral-700: #385159;
+  --neutral-200: #e6e1df;
+  --neutral-100: #faf5f3;
+  --neutral-0: #fff;
+  --salmon-500: #fea36f;
+  --salmon-100: #ffe2d1;
+  --salmon-50: #fff5ef;
+
+  /* FONT SIZE */
+  --font-62: 6.2rem;
+  --font-54: 5.4rem;
+  --font-50: 5rem;
+  --font-46: 4.6rem;
+  --font-40: 4rem;
+  --font-38: 3.8rem;
+  --font-36: 3.6rem;
+  --font-34: 3.4rem;
+  --font-32: 3.2rem;
+  --font-28: 2.8rem;
+  --font-26: 2.6rem;
+  --font-24: 2.4rem;
+  --font-20: 2rem;
+  --font-18: 1.8rem;
+  --font-16: 1.6rem;
+  --font-14: 1.4rem;
+
+  /* SPACING */
+  --spacing-12: 1.2rem;
+  --spacing-14: 1.4rem;
+  --spacing-16: 1.6rem;
+  --spacing-20: 2rem;
+  --spacing-24: 2.4rem;
+  --spacing-32: 3.2rem;
+  --spacing-34: 3.4rem;
+  --spacing-40: 4rem;
+  --spacing-48: 4.8rem;
+  --spacing-64: 6.4rem;
+  --spacing-80: 8rem;
+  --spacing-120: 12rem;
+  --spacing-135: 13.5rem;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; /*  poziome */
+  /* align-items: center;  pionowe */
+  min-height: 100vh;
+  font-family: "Martian Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 800, 600, 400;
+  font-style: normal;
+  /* background-color: aqua; */
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+/* font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal; */
